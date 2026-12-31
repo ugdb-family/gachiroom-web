@@ -1,0 +1,105 @@
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  font: 1rem/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  color: #202d48;
+  letter-spacing: -.05em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: inherit; text-decoration: none }
+a:hover { text-decoration: underline }
+a:focus-visible { outline: 3px solid #182473; outline-offset: 5px }
+.skip { position: absolute; top: -10rem; background: white; padding: 12px; z-index: 3 }
+.skip:focus { top: 0 }
+header, footer, header nav, .brand, .button, #about, .log li {
+  display: flex;
+  align-items: center;
+}
+header, footer { justify-content: space-between; width: min(87%, 1120px); margin: auto }
+header { min-height: 92px; font-weight: 700; padding-block: 12px }
+.home header { position: relative; z-index: 1 }
+.brand { gap: 10px; font-size: 1.56rem; letter-spacing: -.08em }
+.brand img { border-radius: 30% }
+header nav { gap: 36px; font-size: .94rem }
+.button, #download strong {
+  justify-content: center;
+  padding: 11px 21px;
+  border-radius: 40px;
+  background: #20314e;
+  color: white;
+}
+.button:hover { background: #14213a; text-decoration: none }
+footer { padding: 42px 0; font-size: .875rem; line-height: 1.7; letter-spacing: 0; color: #526074 }
+footer strong { font-size: 1.25rem; color: #202d48 }
+footer a { font-weight: 700; letter-spacing: -.05em; padding-block: 10px }
+
+.home h1, .home h2, .home p { margin: 0 }
+.hero {
+  margin-top: -92px;
+  padding: 114px 12px 323px;
+  min-height: 790px;
+  text-align: center;
+  background: url('/sunset.png') center bottom / max(1380px, 100%) 700px no-repeat,
+              linear-gradient(#bcbff8, #ffe1d3 62%, #ffca94);
+  image-rendering: pixelated;
+}
+.hero h1 {
+  font-size: clamp(2.75rem, 5vw, 4.75rem);
+  line-height: 1.22;
+  letter-spacing: -.085em;
+  -webkit-text-stroke: .018em;
+}
+.hero span, .log strong { color: #3659d9 }
+.home p { line-height: 1.7; margin-top: 22px; color: #394e67; font-size: 1.06rem }
+.hero p { font-size: 1.19rem }
+.primary {
+  gap: 12px;
+  background: #3659d9;
+  width: fit-content;
+  padding: 16px 25px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  margin: 27px auto 0;
+  box-shadow: 0 4px #2546bf;
+}
+.primary:hover { background: #284ac8 }
+.home h2 { font-size: 2.5rem; letter-spacing: -.085em; line-height: 1.35; -webkit-text-stroke: .015em }
+#about { flex-direction: row-reverse; width: min(90%, 960px); margin: auto; gap: 9%; padding: 94px 0 }
+#about > * { flex: 1 }
+.log { background: #eff4ff; margin: 0; padding: 44px 35px; border-radius: 30px; list-style: none }
+.log li { padding: 17px; background: white; gap: 14px; border-radius: 17px; box-shadow: 0 6px 12px #2742890a; font-weight: bold }
+.log li + li { margin-top: 12px }
+.log small { display: block; margin-top: 4px; color: #536079; font-weight: normal }
+.log strong { margin-left: auto }
+.log img { width: 48px; height: 48px; border-radius: 50%; background: #c7eafe; image-rendering: pixelated }
+#download { background: #edf4ff; padding: 74px 12px; text-align: center }
+#download p { font-size: 1rem; margin: 15px 0 20px }
+#download strong { display: inline-block; padding: 16px 26px; font-size: 1.125rem }
+
+@media (min-width: 1700px) {
+  .hero { background-size: 100% auto, cover; padding-bottom: 24vw; min-height: 50vw }
+}
+@media (max-width: 830px) {
+  #about { flex-direction: column; gap: 32px; text-align: center; padding: 62px 0 }
+  .log { width: min(100%, 460px); padding: 20px; text-align: left }
+  .home h2 { font-size: 2rem }
+  .hero { min-height: 685px; padding-block: 135px 258px; background-size: 1100px 558px, cover }
+  header nav { gap: 14px }
+}
+@media (max-width: 580px) {
+  header { min-height: 72px; width: 89% }
+  .brand { font-size: 1.31rem; gap: 7px }
+  .brand img { width: 33px; height: 33px }
+  header nav a:first-child { display: none }
+  header .button { padding: 12px 16px; font-size: .82rem }
+  .hero { min-height: 645px; padding-block: 134px 245px; margin-top: -72px; background-size: 1010px 512px, cover }
+  .hero h1 { font-size: clamp(2.25rem, 10.7vw, 3.06rem) }
+  .home p { font-size: .94rem; margin-top: 19px }
+  .primary { font-size: 1rem; padding: 14px 22px }
+  .home h2 { font-size: 1.75rem }
+  .log { padding: 14px }
+  .log li { font-size: .875rem; padding: 12px; gap: 9px }
+  #download { padding: 56px 12px }
+  footer { align-items: start; flex-direction: column-reverse; gap: 14px; font-size: .81rem }
+}

@@ -1,0 +1,93 @@
+.policy {
+  background: white;
+  color: #202d48;
+  line-height: 1.8;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid #dfe5f1;
+}
+
+.policy-wrap {
+  width: min(88%, 760px);
+  margin-inline: auto;
+}
+
+.policy-intro {
+  background: linear-gradient(#bcbff8, #ffe1d3 76%, #ffca94);
+  padding-block: clamp(40px, 6vw, 80px);
+}
+
+.policy h1,
+.policy h2 {
+  margin: 0;
+  color: inherit;
+  line-height: 1.4;
+  letter-spacing: -.055em;
+  -webkit-text-stroke: 0;
+  scroll-margin-top: 24px;
+}
+
+.policy h1 {
+  font-size: clamp(26px, 5vw, 44px);
+}
+
+.policy h2 {
+  font-size: clamp(21px, 3vw, 26px);
+}
+
+.policy p {
+  font-size: 1rem;
+  color: inherit;
+  margin: 1em 0 0;
+  letter-spacing: -.02em;
+  line-height: 1.85;
+}
+
+.policy small {
+  display: block;
+  margin-top: 18px;
+}
+
+.policy nav,
+.policy section {
+  display: block;
+  padding: 38px 0;
+  text-align: left;
+  border-bottom: 1px solid #dfe5f1;
+}
+
+.policy ul {
+  padding: 0;
+  margin: 14px 0 0;
+  list-style: none;
+}
+
+.policy nav ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  column-gap: 20px;
+}
+
+.policy a,
+.policy nav a:last-child {
+  display: inline-block;
+  color: #3659d9;
+  background: transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 8px 0;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.policy a:hover {
+  color: #20314e;
+}
+
+.policy-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 24px;
+}
