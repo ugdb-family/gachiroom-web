@@ -103,3 +103,12 @@ footer a { font-weight: 700; letter-spacing: -.05em; padding-block: 10px }
   #download { padding: 56px 12px }
   footer { align-items: start; flex-direction: column-reverse; gap: 14px; font-size: .81rem }
 }
+
+footer address { font-style: normal; min-width: 0 }
+footer address a { display: flex; gap: 16px; align-items: baseline; padding: 6px 0; font-weight: 400; letter-spacing: 0; color: #3659d9 }
+footer address span { min-width: 6.2em; font-weight: 700; letter-spacing: -.04em; color: #20314e }
+@media (max-width: 880px) {
+  footer { flex-direction: column; align-items: stretch; gap: 16px }
+  footer > div { order: 1; border-top: 1px solid #e1e6ef; padding-top: 20px }
+  footer address a { min-height: 44px; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap }
+}
